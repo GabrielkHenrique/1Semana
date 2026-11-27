@@ -206,7 +206,7 @@ function motion() {
   $('motion').textContent = paused ? 'Continuar movimento' : 'Pausar movimento';
   updateTimer();
 }
-$('motion').addEventListener('click', () => { paused = !paused; motion(); });
+
 let films = readArray('gf-films').filter(f => f && typeof f.title === 'string' && typeof f.note === 'string').map(f => ({title:f.title.slice(0,100),note:f.note.slice(0,220)}));
 function renderFilms() {
   document.querySelectorAll('.custom-film').forEach(el => el.remove());
