@@ -1,0 +1,72 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" width="200" height="200">
+      <defs>
+        <radialGradient id="bodyGrad" cx="45%" cy="40%" r="60%">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="100%" stop-color="#f5e8ec"/>
+        </radialGradient>
+        <filter id="softShadow">
+          <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#e8192c" flood-opacity=".15"/>
+        </filter>
+      </defs>
+
+      <!-- SHADOW -->
+      <ellipse cx="100" cy="190" rx="55" ry="8" fill="rgba(232,25,44,.1)"/>
+
+      <!-- BODY -->
+      <ellipse cx="100" cy="140" rx="52" ry="48" fill="url(#bodyGrad)" filter="url(#softShadow)"/>
+
+      <!-- ARMS -->
+      <ellipse cx="52" cy="148" rx="18" ry="10" fill="#ffffff" stroke="#f0d0d8" stroke-width="1" transform="rotate(-20 52 148)"/>
+      <ellipse cx="148" cy="148" rx="18" ry="10" fill="#ffffff" stroke="#f0d0d8" stroke-width="1" transform="rotate(20 148 148)"/>
+
+      <!-- LEGS -->
+      <rect x="76" y="178" width="18" height="14" rx="9" fill="#ffffff" stroke="#f0d0d8" stroke-width="1"/>
+      <rect x="106" y="178" width="18" height="14" rx="9" fill="#ffffff" stroke="#f0d0d8" stroke-width="1"/>
+
+      <!-- OUTFIT (red dungarees) -->
+      <path d="M 60 140 Q 60 165 80 175 L 120 175 Q 140 165 140 140 Z" fill="#e8192c" opacity=".85"/>
+      <!-- pocket -->
+      <rect x="88" y="148" width="24" height="18" rx="5" fill="#ff4d5e" stroke="#c8101e" stroke-width="1"/>
+      <circle cx="100" cy="157" r="3" fill="#ffffff" opacity=".6"/>
+      <!-- straps -->
+      <rect x="82" y="128" width="8" height="20" rx="4" fill="#e8192c"/>
+      <rect x="110" y="128" width="8" height="20" rx="4" fill="#e8192c"/>
+
+      <!-- HEAD -->
+      <ellipse cx="100" cy="88" rx="52" ry="48" fill="url(#bodyGrad)" filter="url(#softShadow)"/>
+
+      <!-- EARS -->
+      <ellipse cx="57" cy="52" rx="16" ry="14" fill="#ffffff" stroke="#f0d0d8" stroke-width="1.5"/>
+      <ellipse cx="143" cy="52" rx="16" ry="14" fill="#ffffff" stroke="#f0d0d8" stroke-width="1.5"/>
+
+      <!-- BOW - big red bow on left ear -->
+      <g transform="translate(135,32) rotate(-5)">
+        <!-- left wing -->
+        <path d="M 0 0 Q -16 -10 -20 0 Q -16 10 0 0Z" fill="#e8192c"/>
+        <path d="M 0 0 Q -16 -8 -18 0 Q -16 8 0 0Z" fill="#ff2a3d" opacity=".6"/>
+        <!-- right wing -->
+        <path d="M 0 0 Q 16 -10 20 0 Q 16 10 0 0Z" fill="#e8192c"/>
+        <path d="M 0 0 Q 16 -8 18 0 Q 16 8 0 0Z" fill="#ff2a3d" opacity=".6"/>
+        <!-- center knot -->
+        <circle cx="0" cy="0" r="5" fill="#c8101e"/>
+        <circle cx="0" cy="0" r="3" fill="#e8192c"/>
+      </g>
+
+      <!-- FACE -->
+      <!-- eyes -->
+      <ellipse cx="82" cy="88" rx="6" ry="7" fill="#1a0808"/>
+      <ellipse cx="118" cy="88" rx="6" ry="7" fill="#1a0808"/>
+      <circle cx="84" cy="85" r="2" fill="white" opacity=".9"/>
+      <circle cx="120" cy="85" r="2" fill="white" opacity=".9"/>
+
+      <!-- NOSE (tiny oval, yellow) -->
+      <ellipse cx="100" cy="97" rx="5" ry="3.5" fill="#f9c74f"/>
+
+      <!-- WHISKERS -->
+      <line x1="56" y1="94" x2="88" y2="97" stroke="#c0a0a8" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="54" y1="100" x2="88" y2="100" stroke="#c0a0a8" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="56" y1="106" x2="88" y2="103" stroke="#c0a0a8" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="112" y1="97" x2="144" y2="94" stroke="#c0a0a8" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="112" y1="100" x2="146" y2="100" stroke="#c0a0a8" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="112" y1="103" x2="144" y2="106" stroke="#c0a0a8" stroke-width="1.2" stroke-linecap="round"/>
+    </svg>

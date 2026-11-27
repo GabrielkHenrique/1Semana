@@ -1,0 +1,110 @@
+[
+  {
+    "id": "tangled",
+    "title": "Enrolados",
+    "source": "https://movies.disney.com/tangled",
+    "year": 2010,
+    "tags": [
+      "animacao",
+      "romance"
+    ],
+    "description": "Rapunzel sai da torre com Flynn e descobre o mundo.",
+    "reason": "Aventura, músicas e romance para quem gosta de animação.",
+    "image": "assets/films/tangled.jpg",
+    "imageSource": "https://lumiere-a.akamaihd.net/v1/images/p_tangled_20509_cd0a5809.jpeg?region=0,0,600,900&width=480"
+  },
+  {
+    "id": "elemental",
+    "title": "Elementos",
+    "source": "https://movies.disney.com/elemental",
+    "year": 2023,
+    "tags": [
+      "animacao",
+      "romance"
+    ],
+    "description": "Faísca e Gota se aproximam numa cidade onde os elementos vivem separados.",
+    "reason": "Para juntar o gosto de vocês por animação e histórias de amor.",
+    "image": "assets/films/elemental.jpg",
+    "imageSource": "https://lumiere-a.akamaihd.net/v1/images/p_disneyplusoriginals_elemental_poster_rebrand_a0788af2.jpeg?region=0,0,600,900&width=480"
+  },
+  {
+    "id": "luca",
+    "title": "Luca",
+    "source": "https://movies.disney.com/luca",
+    "year": 2021,
+    "tags": [
+      "animacao"
+    ],
+    "description": "Dois amigos passam um verão na costa italiana escondendo um segredo.",
+    "reason": "Pelo clima de praia e férias que lembra Teen Beach Movie.",
+    "image": "assets/films/luca.jpg",
+    "imageSource": "https://lumiere-a.akamaihd.net/v1/images/p_luca_21670_3c13c611.jpeg?region=0,0,600,900&width=480"
+  },
+  {
+    "id": "enchanted",
+    "title": "Encantada",
+    "source": "https://movies.disney.com/enchanted",
+    "year": 2007,
+    "tags": [
+      "romance"
+    ],
+    "description": "Uma princesa de conto de fadas vai parar em Nova York.",
+    "reason": "Musical, romance e comédia com cara de tarde no sofá.",
+    "image": "assets/films/enchanted.jpg",
+    "imageSource": "https://lumiere-a.akamaihd.net/v1/images/p_enchanted_19751_8adb9bba.jpeg?region=0,0,600,900&width=480"
+  },
+  {
+    "id": "13goingon30",
+    "title": "De Repente 30",
+    "source": "https://www.sonypictures.com/movies/13goingon30",
+    "year": 2004,
+    "tags": [
+      "romance"
+    ],
+    "description": "Jenna tem 13 anos e acorda com 30, longe do melhor amigo da infância.",
+    "reason": "Romance dos anos 2000, reencontros e bastante nostalgia.",
+    "image": "assets/films/13goingon30.jpg",
+    "imageSource": "https://www.sonypictures.com/sites/default/files/styles/max_860x460/public/title-key-art/13goingon30_rating_onesheet_1400x2100.jpg?itok=_OGv6ZjP"
+  },
+  {
+    "id": "the-princess-diaries",
+    "title": "O Diário da Princesa",
+    "source": "https://movies.disney.com/the-princess-diaries",
+    "year": 2001,
+    "tags": [
+      "romance"
+    ],
+    "description": "Mia descobre que é herdeira de um pequeno reino e precisa lidar com a novidade.",
+    "reason": "Escola, primeiro amor e aquela comédia adolescente da Disney.",
+    "image": "assets/films/the-princess-diaries.jpg",
+    "imageSource": "https://lumiere-a.akamaihd.net/v1/images/p_theprincessdiaries_19875_2ef7e437.jpeg?region=0,0,600,900&width=480"
+  },
+  {
+    "id": "wall-e",
+    "title": "WALL·E",
+    "source": "https://movies.disney.com/wall-e",
+    "year": 2008,
+    "tags": [
+      "animacao",
+      "romance"
+    ],
+    "description": "Um robô que vive sozinho na Terra conhece EVA e parte atrás dela.",
+    "reason": "Um romance contado mais por gestos do que por palavras.",
+    "image": "assets/films/wall-e.jpg",
+    "imageSource": "https://lumiere-a.akamaihd.net/v1/images/p_walle_19753_69f7ff00.jpeg?region=0,0,600,900&width=480"
+  },
+  {
+    "id": "the-princess-and-the-frog",
+    "title": "A Princesa e o Sapo",
+    "source": "https://movies.disney.com/the-princess-and-the-frog",
+    "year": 2009,
+    "tags": [
+      "animacao",
+      "romance"
+    ],
+    "description": "Tiana e um príncipe transformado em sapo atravessam uma aventura em Nova Orleans.",
+    "reason": "Animação desenhada à mão, jazz e um casal que começa se estranhando.",
+    "image": "assets/films/the-princess-and-the-frog.jpg",
+    "imageSource": "https://lumiere-a.akamaihd.net/v1/images/p_theprincessandthefrog_20499_1c5f55a1.jpeg?region=0,0,600,900&width=480"
+  }
+]
